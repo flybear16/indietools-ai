@@ -1,5 +1,8 @@
 # IndieTools.ai
 
+> **AI编程 × 智能硬件实践者** · 让想法长出骨头
+
+
 > AI tools directory for indie developers - curated collection of AI-powered tools to help solo developers build, launch, and grow.
 
 ## 🎯 Project Overview
