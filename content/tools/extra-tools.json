@@ -510,5 +510,18 @@
     "techStack": ["scheduling", "open-source"],
     "categorySlug": "marketing-seo",
     "status": "approved"
+  },
+  {
+    "name": "Roblox GUI Maker",
+    "slug": "roblox-gui-maker",
+    "description": "Free AI-assisted Roblox Studio GUI planner for ScreenGui layouts, HUDs, menus, and Lua UI starter-code ideas",
+    "websiteUrl": "https://robloxguimaker.dev/",
+    "pricingModel": "free",
+    "hasFreeTier": true,
+    "hasOpenSource": false,
+    "hasApi": false,
+    "techStack": ["roblox", "gui", "lua", "game-dev"],
+    "categorySlug": "design-ui",
+    "status": "approved"
   }
 ]
